@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculadoraGrid20003634.CalculadoraPage"
+             BackgroundColor="#1C1C1E"
+             Title="Calculadora MAUI">
+
+
+    <Grid RowSpacing="8" 
+          ColumnSpacing="8" 
+          Padding="16"
+          VerticalOptions="FillAndExpand"
+          HorizontalOptions="FillAndExpand">
+
+      
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+       
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+       
+        <Label Text="0"
+               TextColor="White"
+               FontSize="64"
+               HorizontalTextAlignment="End"
+               VerticalTextAlignment="End"
+               Grid.Row="0"
+               Grid.Column="0"
+               Grid.ColumnSpan="4"
+               Padding="0,0,10,20" />
+
+       
+        <Button Text="C" Grid.Row="1" Grid.Column="0" BackgroundColor="#A5A5A5" TextColor="Black" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="+/-" Grid.Row="1" Grid.Column="1" BackgroundColor="#A5A5A5" TextColor="Black" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="%" Grid.Row="1" Grid.Column="2" BackgroundColor="#A5A5A5" TextColor="Black" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="÷" Grid.Row="1" Grid.Column="3" BackgroundColor="#FF9F0A" TextColor="White" FontSize="28" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+
+       
+        <Button Text="7" Grid.Row="2" Grid.Column="0" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="8" Grid.Row="2" Grid.Column="1" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="9" Grid.Row="2" Grid.Column="2" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="×" Grid.Row="2" Grid.Column="3" BackgroundColor="#FF9F0A" TextColor="White" FontSize="28" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+
+        
+        <Button Text="4" Grid.Row="3" Grid.Column="0" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="5" Grid.Row="3" Grid.Column="1" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="6" Grid.Row="3" Grid.Column="2" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="-" Grid.Row="3" Grid.Column="3" BackgroundColor="#FF9F0A" TextColor="White" FontSize="28" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+
+      
+        <Button Text="1" Grid.Row="4" Grid.Column="0" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="2" Grid.Row="4" Grid.Column="1" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="3" Grid.Row="4" Grid.Column="2" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="+" Grid.Row="4" Grid.Column="3" BackgroundColor="#FF9F0A" TextColor="White" FontSize="28" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+
+        
+        <Button Text="0" Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" HorizontalOptions="FillAndExpand" />
+        <Button Text="." Grid.Row="5" Grid.Column="2" BackgroundColor="#333333" TextColor="White" FontSize="24" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+        <Button Text="=" Grid.Row="5" Grid.Column="3" BackgroundColor="#FF9F0A" TextColor="White" FontSize="28" CornerRadius="40" HeightRequest="80" WidthRequest="80" />
+
+    </Grid>
+</ContentPage>
